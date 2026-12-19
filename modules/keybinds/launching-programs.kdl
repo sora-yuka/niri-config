@@ -1,0 +1,15 @@
+binds {
+    // Suggested binds for running programs: terminal, launcher, screen locker.
+    Mod+Shift+Slash    { show-hotkey-overlay; }
+
+    Mod+Return repeat=false { spawn "ghostty"; }
+    Mod+Shift+Return repeat=false { spawn "nautilus"; }
+    Mod+Space repeat=false { spawn "qs" "ipc" "call" "launcher" "toggle"; }
+    Mod+Alt+L repeat=false { spawn "qs" "ipc" "call" "lock" "lock"; }
+    Mod+Comma repeat=false { spawn "qs" "ipc" "call" "settings" "toggle"; }
+    Mod+P repeat=false { spawn "qs" "ipc" "call" "power" "toggle"; }
+    Mod+Alt+V repeat=false { spawn "qs" "ipc" "call" "clipboard" "toggle"; }
+    Mod+N repeat=false { spawn "qs" "ipc" "call" "notifications" "toggle"; }
+    Mod+Alt+N repeat=false { spawn "qs" "ipc" "call" "notifications" "clear"; }
+    Mod+Shift+N repeat=false { spawn "qs" "ipc" "call" "notifications" "toggleDnd"; }
+}
